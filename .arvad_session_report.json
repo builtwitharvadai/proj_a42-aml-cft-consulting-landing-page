@@ -3,20 +3,16 @@
   "files_modified": ["index.html"],
   "decisions": [
     {
-      "what": "Added Font Awesome 6.5.2 CDN via cdnjs in the <head>",
-      "why": "Spec required a Font Awesome 6 CDN link using latest stable; cdnjs is a reliable CDN and 6.5.2 is stable. Included SRI and crossorigin per security best practices."
+      "what": "Replaced the About section placeholder with full credibility content: H2 'Why Choose Us', intro paragraph, .stats-bar with four dl stat items, and .credibility-grid with three <article> blocks (Certifications, Expertise, Industries)",
+      "why": "Specification required these subsections with these exact class names, dl-based stats, and three content blocks each carrying a Font Awesome icon (fa-award, fa-globe, fa-building)."
     },
     {
-      "what": "Replaced placeholder in #services with H2, intro paragraph, and .services-grid containing 5 <article class='service-card'> elements",
-      "why": "Directly follows the specification for card-based layout with icon, H3, and description. Used <article> because each card is self-contained content."
+      "what": "Used semantic <article> elements for each credibility block and <ul> lists for the regulatory frameworks and industries content",
+      "why": "HTML rule guide requires semantic elements over generic divs for self-contained content and lists for enumerated items; this also improves accessibility."
     },
     {
-      "what": "Used fa-shield-halved, fa-chart-line, fa-file-contract, fa-chalkboard-user, fa-handshake for the five services",
-      "why": "Icons explicitly listed in the specification; mapped each to the most semantically fitting service."
-    },
-    {
-      "what": "Each service card links its H3 to the article via aria-labelledby",
-      "why": "Improves accessibility for the article landmarks per HTML rules Tier 2 guidance."
+      "what": "Included three Unsplash placeholder images with explicit width/height, loading='lazy', decoding='async', and descriptive alt text",
+      "why": "Spec called for placeholder Unsplash badge imagery; Tier-2 HTML rules mandate dimensions, lazy loading for below-fold images, and non-empty alt text for content images."
     }
   ],
   "tools_used": ["Read", "Edit", "Write"]
