@@ -1,19 +1,23 @@
 {
-  "files_created": ["index.html"],
-  "files_modified": [],
+  "files_created": [],
+  "files_modified": ["index.html"],
   "decisions": [
     {
-      "what": "Created semantic HTML5 index.html with hero, services, about, contact sections, header nav, and footer",
-      "why": "Task specification required a full-page semantic HTML5 structure with hero section as the primary entry point plus placeholder sections for later development"
+      "what": "Added Font Awesome 6.5.2 CDN via cdnjs in the <head>",
+      "why": "Spec required a Font Awesome 6 CDN link using latest stable; cdnjs is a reliable CDN and 6.5.2 is stable. Included SRI and crossorigin per security best practices."
     },
     {
-      "what": "Included skip link, aria-labelledby on sections, aria-current on active nav, and section HTML comments",
-      "why": "Accessibility guidance from the rule guide (Tier 1/2 landing page) and specification requirement for section-marker HTML comments"
+      "what": "Replaced placeholder in #services with H2, intro paragraph, and .services-grid containing 5 <article class='service-card'> elements",
+      "why": "Directly follows the specification for card-based layout with icon, H3, and description. Used <article> because each card is self-contained content."
     },
     {
-      "what": "Omitted inline styles and external CSS/JS references",
-      "why": "Specification explicitly states 'No inline styles - structure only' and forbidden_imports includes styles.css and script.js"
+      "what": "Used fa-shield-halved, fa-chart-line, fa-file-contract, fa-chalkboard-user, fa-handshake for the five services",
+      "why": "Icons explicitly listed in the specification; mapped each to the most semantically fitting service."
+    },
+    {
+      "what": "Each service card links its H3 to the article via aria-labelledby",
+      "why": "Improves accessibility for the article landmarks per HTML rules Tier 2 guidance."
     }
   ],
-  "tools_used": ["Read", "Write"]
+  "tools_used": ["Read", "Edit", "Write"]
 }
