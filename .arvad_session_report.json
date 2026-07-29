@@ -3,16 +3,16 @@
   "files_modified": ["index.html"],
   "decisions": [
     {
-      "what": "Replaced the About section placeholder with full credibility content: H2 'Why Choose Us', intro paragraph, .stats-bar with four dl stat items, and .credibility-grid with three <article> blocks (Certifications, Expertise, Industries)",
-      "why": "Specification required these subsections with these exact class names, dl-based stats, and three content blocks each carrying a Font Awesome icon (fa-award, fa-globe, fa-building)."
+      "what": "Replaced contact section placeholder with complete Formspree-integrated form",
+      "why": "Task specification required a full B2B lead capture form with name, company, email, phone (optional), message, honeypot field, and submit button, plus intro copy and note below form."
     },
     {
-      "what": "Used semantic <article> elements for each credibility block and <ul> lists for the regulatory frameworks and industries content",
-      "why": "HTML rule guide requires semantic elements over generic divs for self-contained content and lists for enumerated items; this also improves accessibility."
+      "what": "Kept the honeypot _gotcha input with inline display:none style as specified, and added tabindex=-1 and autocomplete=off to further reduce accidental interaction",
+      "why": "Spec explicitly requested inline style for spam prevention; the added attributes strengthen honeypot behavior without deviating from the spec."
     },
     {
-      "what": "Included three Unsplash placeholder images with explicit width/height, loading='lazy', decoding='async', and descriptive alt text",
-      "why": "Spec called for placeholder Unsplash badge imagery; Tier-2 HTML rules mandate dimensions, lazy loading for below-fold images, and non-empty alt text for content images."
+      "what": "Added autocomplete and inputmode attributes on standard fields (name, organization, email, tel)",
+      "why": "Aligned with the project's Tier 2 HTML rules for forms; improves mobile usability without changing the specified structure."
     }
   ],
   "tools_used": ["Read", "Edit", "Write"]
