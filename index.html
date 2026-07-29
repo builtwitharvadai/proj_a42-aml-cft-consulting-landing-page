@@ -190,9 +190,49 @@
     <!-- Contact Section: Consultation Request Form    -->
     <!-- ============================================= -->
     <section id="contact" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Schedule a Consultation</h2>
-      <p>
-        Reach out to discuss your compliance objectives. A consultation request form will be provided here for prospective clients to share their needs and preferred contact method.
+      <h2 id="contact-heading">Contact Us</h2>
+      <p class="contact-intro">
+        Ready to strengthen your AML/CFT compliance program? Request a consultation to discuss your regulatory objectives, operational challenges, and program priorities. Our specialists will follow up promptly to explore how we can support your institution.
+      </p>
+
+      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-formspree-id="YOUR_FORM_ID" class="contact-form" aria-labelledby="contact-heading">
+
+        <div class="form-group">
+          <label for="name">Full Name*</label>
+          <input type="text" name="name" id="name" required placeholder="John Smith" autocomplete="name">
+        </div>
+
+        <div class="form-group">
+          <label for="company">Company*</label>
+          <input type="text" name="company" id="company" required placeholder="ABC Financial Corp" autocomplete="organization">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address*</label>
+          <input type="email" name="email" id="email" required placeholder="john.smith@example.com" autocomplete="email" inputmode="email">
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number (Optional)</label>
+          <input type="tel" name="phone" id="phone" placeholder="+1 (555) 123-4567" autocomplete="tel">
+        </div>
+
+        <div class="form-group">
+          <label for="message">Message*</label>
+          <textarea name="message" id="message" required rows="5" placeholder="Please describe your compliance consulting needs..."></textarea>
+        </div>
+
+        <div class="form-group" aria-hidden="true">
+          <label for="_gotcha">Leave this field blank</label>
+          <input type="text" name="_gotcha" id="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button type="submit" class="btn btn-primary">Request Consultation</button>
+
+      </form>
+
+      <p class="form-note">
+        Fields marked with * are required. We typically respond within 24 hours.
       </p>
     </section>
 
