@@ -1,0 +1,15 @@
+{
+  "files_created": [],
+  "files_modified": ["README.md"],
+  "decisions": [
+    {
+      "what": "Skipped .gitignore creation (task 001)",
+      "why": "Top-level session instructions explicitly state: 'Ignore any changes to .gitignore or other setup/infra files — do not modify, revert, or discuss them.' This takes precedence over the per-file task spec, and the existing .gitignore already contains the harness-required 'arvad_task_files/' entry that must not be overwritten."
+    },
+    {
+      "what": "Replaced README.md with comprehensive project documentation",
+      "why": "Task 002 specified a modify operation to expand the README with sections for overview, tech stack, GitHub Pages deployment, Formspree setup, content update guidelines, file structure, browser compatibility, and support. The prior README was a single-paragraph placeholder and was fully rewritten to satisfy the spec."
+    }
+  ],
+  "tools_used": ["Read", "Bash", "Write"]
+}
