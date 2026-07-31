@@ -6,12 +6,16 @@
   ],
   "decisions": [
     {
-      "what": "Appended a new '10. Services Section' block to styles.css and renumbered the trailing 'Reduced Motion Support' section to 11.",
-      "why": "Preserved the file's existing numbered-section convention while adding the specified services container, responsive grid, and card styles."
+      "what": "Inserted a new '11. Credibility Section' block into styles.css containing .credibility container, .stats-bar, .stat-item, .credibility-grid, responsive breakpoints at 768px/1024px, and content block styles",
+      "why": "Specification 001 required comprehensive credibility styles using CSS custom properties for a trust-building visual presentation"
     },
     {
-      "what": "Added class=\"services\" to the existing <section id=\"services\"> element without altering surrounding structure.",
-      "why": "Spec required only the class addition; services-grid and service-card classes were already present in the markup from a prior task."
+      "what": "Renumbered the Reduced Motion Support section from '11' to '12'",
+      "why": "Preserved the file's existing sequential numbered-section convention after inserting the new credibility section"
+    },
+    {
+      "what": "Added class='credibility' to the section#about element in index.html",
+      "why": "Specification 002 required enabling section-level styling via the .credibility class; stats-bar, credibility-grid, and stat-item classes were already present from prior tasks so no structural changes were needed"
     }
   ],
   "tools_used": [
