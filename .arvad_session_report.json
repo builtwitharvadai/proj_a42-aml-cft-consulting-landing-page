@@ -6,16 +6,24 @@
   ],
   "decisions": [
     {
-      "what": "Inserted a new '11. Credibility Section' block into styles.css containing .credibility container, .stats-bar, .stat-item, .credibility-grid, responsive breakpoints at 768px/1024px, and content block styles",
-      "why": "Specification 001 required comprehensive credibility styles using CSS custom properties for a trust-building visual presentation"
+      "what": "Added a new '12. Contact Section' block in styles.css before the reduced motion support section, and renumbered reduced motion to '13'",
+      "why": "Preserves the existing numbered section layout and keeps reduced-motion rules last so they override any transition/animation declarations above them"
     },
     {
-      "what": "Renumbered the Reduced Motion Support section from '11' to '12'",
-      "why": "Preserved the file's existing sequential numbered-section convention after inserting the new credibility section"
+      "what": "Wrapped the name and email form-group divs together in a single .form-row on index.html",
+      "why": "The spec calls for a two-column layout on desktop via .form-row, and name/email is the standard pairing for that layout"
     },
     {
-      "what": "Added class='credibility' to the section#about element in index.html",
-      "why": "Specification 002 required enabling section-level styling via the .credibility class; stats-bar, credibility-grid, and stat-item classes were already present from prior tasks so no structural changes were needed"
+      "what": "Replaced the trailing '*' text in required-field labels with a <span class='required'>*</span>",
+      "why": "The spec requires a dedicated required indicator span so CSS can color it independently via label .required"
+    },
+    {
+      "what": "Moved the form-note paragraph inside the <form> element, directly after the submit button",
+      "why": "The spec states the form note should follow the submit button; keeping it inside the form ties it semantically to the submission action"
+    },
+    {
+      "what": "Added class='contact' to the section#contact element",
+      "why": "Spec 002 explicitly required the contact class on the section container to enable the new .contact CSS styles"
     }
   ],
   "tools_used": [
