@@ -1,34 +1,23 @@
 {
   "files_created": [],
-  "files_modified": [
-    "styles.css",
-    "index.html"
-  ],
+  "files_modified": ["styles.css", "index.html"],
   "decisions": [
     {
-      "what": "Added a new '12. Contact Section' block in styles.css before the reduced motion support section, and renumbered reduced motion to '13'",
-      "why": "Preserves the existing numbered section layout and keeps reduced-motion rules last so they override any transition/animation declarations above them"
+      "what": "Added footer CSS section (section 13) with dark background, 4-column responsive grid, contact link icon styling, social links, and footer-bottom bar.",
+      "why": "Specification requires professional dark footer with multi-column responsive layout, styled contact links, social icon hover animation, and copyright bar."
     },
     {
-      "what": "Wrapped the name and email form-group divs together in a single .form-row on index.html",
-      "why": "The spec calls for a two-column layout on desktop via .form-row, and name/email is the standard pairing for that layout"
+      "what": "Wrapped the four footer columns in a .footer-columns grid container inside .footer-content, and kept footer-bottom inside .footer-content.",
+      "why": "Specification calls for wrapping columns in a footer-columns container so the CSS grid can apply; keeping footer-bottom inside footer-content preserves consistent max-width padding."
     },
     {
-      "what": "Replaced the trailing '*' text in required-field labels with a <span class='required'>*</span>",
-      "why": "The spec requires a dedicated required indicator span so CSS can color it independently via label .required"
+      "what": "Added .social-links class wrapper around the LinkedIn link in the Connect column.",
+      "why": "Specification explicitly requires social-links class on the container holding social media links."
     },
     {
-      "what": "Moved the form-note paragraph inside the <form> element, directly after the submit button",
-      "why": "The spec states the form note should follow the submit button; keeping it inside the form ties it semantically to the submission action"
-    },
-    {
-      "what": "Added class='contact' to the section#contact element",
-      "why": "Spec 002 explicitly required the contact class on the section container to enable the new .contact CSS styles"
+      "what": "Renumbered the reduced-motion section from 13 to 14 to keep numbering sequential after inserting the new footer section.",
+      "why": "Preserves the existing convention of numbered section headers in styles.css."
     }
   ],
-  "tools_used": [
-    "Read",
-    "Edit",
-    "Write"
-  ]
+  "tools_used": ["Read", "Edit", "Write"]
 }
