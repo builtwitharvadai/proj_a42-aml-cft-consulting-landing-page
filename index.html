@@ -18,17 +18,20 @@
   <!-- Site Header: Logo and Primary Navigation      -->
   <!-- ============================================= -->
   <header>
-    <div class="site-branding">
+    <div class="header-content">
       <a href="#hero" class="site-logo">AML/CFT Advisory</a>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="#hero" aria-current="page">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="mobile-menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="main-nav">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
     </div>
-    <nav aria-label="Main navigation">
-      <ul>
-        <li><a href="#hero" aria-current="page">Home</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
   </header>
 
   <main id="main">
@@ -36,16 +39,16 @@
     <!-- ============================================= -->
     <!-- Hero Section: Primary Entry Point             -->
     <!-- ============================================= -->
-    <section id="hero" aria-labelledby="hero-heading">
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
       <div class="hero-content">
         <h1 id="hero-heading">Expert AML/CFT Compliance Consulting</h1>
-        <p class="hero-subheadline">
+        <p class="subheadline">
           Trusted regulatory expertise in anti-money laundering and counter-financing of terrorism advisory for banks, fintechs, and financial institutions navigating complex compliance obligations.
         </p>
-        <p class="hero-value-proposition">
+        <p class="value-proposition">
           We help financial institutions design, implement, and strengthen risk-based compliance programs that meet FATF standards and local regulatory expectations, reducing enforcement risk while streamlining operations.
         </p>
-        <a href="#contact" class="btn btn-primary" role="button">Schedule Consultation</a>
+        <a href="#contact" class="cta-button" role="button">Schedule Consultation</a>
       </div>
     </section>
 
