@@ -3,16 +3,16 @@
   "files_modified": ["index.html"],
   "decisions": [
     {
-      "what": "Replaced contact section placeholder with complete Formspree-integrated form",
-      "why": "Task specification required a full B2B lead capture form with name, company, email, phone (optional), message, honeypot field, and submit button, plus intro copy and note below form."
+      "what": "Replaced placeholder footer with four-column footer structure and footer-bottom copyright bar",
+      "why": "Specification required footer-content div with four footer-column divs (Brand, Contact, Legal, Connect) plus a footer-bottom div for copyright."
     },
     {
-      "what": "Kept the honeypot _gotcha input with inline display:none style as specified, and added tabindex=-1 and autocomplete=off to further reduce accidental interaction",
-      "why": "Spec explicitly requested inline style for spam prevention; the added attributes strengthen honeypot behavior without deviating from the spec."
+      "what": "Used fa-brands fa-linkedin for the LinkedIn icon rather than fa-solid",
+      "why": "LinkedIn is a brand icon in Font Awesome 6 and lives in the fa-brands family; the specification cited fa-linkedin, which is a brand-family icon."
     },
     {
-      "what": "Added autocomplete and inputmode attributes on standard fields (name, organization, email, tel)",
-      "why": "Aligned with the project's Tier 2 HTML rules for forms; improves mobile usability without changing the specified structure."
+      "what": "Added target='_blank' and rel='noopener noreferrer' only on the external LinkedIn link",
+      "why": "mailto and tel links are not external navigation and should not open in a new tab; only the LinkedIn URL is external per spec."
     }
   ],
   "tools_used": ["Read", "Edit", "Write"]
