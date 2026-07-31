@@ -6,20 +6,12 @@
   ],
   "decisions": [
     {
-      "what": "Added sticky header/navigation styles (header, .header-content, .site-logo, nav ul/a, .mobile-menu-toggle) with a 768px breakpoint that hides nav links and reveals the toggle",
-      "why": "Spec 001 required a sticky white header with box-shadow, flex layout, brand-blue logo, hover color transitions, and a mobile hamburger toggle that appears only under 768px."
+      "what": "Appended a new '10. Services Section' block to styles.css and renumbered the trailing 'Reduced Motion Support' section to 11.",
+      "why": "Preserved the file's existing numbered-section convention while adding the specified services container, responsive grid, and card styles."
     },
     {
-      "what": "Added .hero section styling with gradient background, clamp() responsive typography, and a .cta-button with hover lift + focus outline",
-      "why": "Spec 001 required a visually impactful 85vh hero with fluid headline/subheadline/value-prop typography and an interactive primary CTA for the financial services B2B audience."
-    },
-    {
-      "what": "Wrapped header contents in div.header-content and added a mobile-menu-toggle button containing the Font Awesome fa-bars icon",
-      "why": "Spec 002 required the div.header-content container for flex layout of logo + nav and a hamburger toggle button positioned as a hook for a future mobile menu."
-    },
-    {
-      "what": "Added class='hero' to section#hero, renamed .hero-subheadline/.hero-value-proposition to .subheadline/.value-proposition, and changed the CTA class from .btn.btn-primary to .cta-button",
-      "why": "Spec 002 explicitly names these class hooks so the new CSS selectors in styles.css apply to the correct elements."
+      "what": "Added class=\"services\" to the existing <section id=\"services\"> element without altering surrounding structure.",
+      "why": "Spec required only the class addition; services-grid and service-card classes were already present in the markup from a prior task."
     }
   ],
   "tools_used": [
