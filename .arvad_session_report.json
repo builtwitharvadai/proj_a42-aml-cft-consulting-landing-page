@@ -1,19 +1,19 @@
 {
-  "files_created": [],
+  "files_created": ["styles.css"],
   "files_modified": ["index.html"],
   "decisions": [
     {
-      "what": "Replaced placeholder footer with four-column footer structure and footer-bottom copyright bar",
-      "why": "Specification required footer-content div with four footer-column divs (Brand, Contact, Legal, Connect) plus a footer-bottom div for copyright."
+      "what": "Created styles.css with :root design tokens, CSS reset, typography, layout utilities, and mobile-first responsive rules",
+      "why": "Specification 001 required a foundational stylesheet using professional blues/grays for the financial services audience, a spacing scale from --spacing-xs to --spacing-2xl, a full font-size scale, and base body/heading/paragraph/link styling."
     },
     {
-      "what": "Used fa-brands fa-linkedin for the LinkedIn icon rather than fa-solid",
-      "why": "LinkedIn is a brand icon in Font Awesome 6 and lives in the fa-brands family; the specification cited fa-linkedin, which is a brand-family icon."
+      "what": "Included Merriweather (serif) as --font-heading with Georgia/serif fallbacks",
+      "why": "Spec listed Merriweather for headings; local serif fallbacks keep the page professional if the Google Fonts request fails."
     },
     {
-      "what": "Added target='_blank' and rel='noopener noreferrer' only on the external LinkedIn link",
-      "why": "mailto and tel links are not external navigation and should not open in a new tab; only the LinkedIn URL is external per spec."
+      "what": "Added Google Fonts preconnect and Merriweather link plus styles.css link to index.html <head>, placed after Font Awesome",
+      "why": "Specification 002 required preconnect hints for performance, the Merriweather stylesheet, and the local styles.css link ordered after Font Awesome so custom styles can override defaults."
     }
   ],
-  "tools_used": ["Read", "Edit", "Write"]
+  "tools_used": ["Read", "Write", "Edit"]
 }
