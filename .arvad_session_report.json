@@ -1,21 +1,25 @@
 {
   "files_created": [],
   "files_modified": [
-    "script.js",
-    "styles.css"
+    "index.html",
+    "README.md"
   ],
   "decisions": [
     {
-      "what": "Placed mobile menu code in a separate IIFE appended after the existing IIFE in script.js",
-      "why": "The existing IIFE already defines a `const navLinks` scoped to smooth-scroll anchors. A separate IIFE avoids identifier collision with the spec's `const navLinks = document.querySelectorAll('nav a')` and cleanly isolates the mobile menu concern."
+      "what": "Replaced the existing <meta name=\"description\"> tag rather than adding a duplicate.",
+      "why": "The spec provided an updated, more comprehensive description string. Having two competing description meta tags is invalid for SEO, so the existing shorter one was replaced with the spec's version and repositioned per the spec's ordering instruction."
     },
     {
-      "what": "Added aria-expanded state updates on the toggle button inside toggleMobileMenu()",
-      "why": "The task description emphasizes accessibility and the button already ships with aria-expanded=\"false\" in index.html; keeping that attribute in sync with the visual state ensures assistive tech reports the correct menu state."
+      "what": "Placed the favicon <link> immediately after the viewport meta tag and kept single-quoted attribute values.",
+      "why": "The spec explicitly places new tags after charset/viewport, and the favicon SVG href contains double quotes so the attribute must use single quotes to remain valid."
     },
     {
-      "what": "Enhanced the existing @media (max-width: 768px) nav ul rule in-place instead of appending a duplicate block",
-      "why": "Duplicated media queries would leave conflicting `display: none` and `display: flex` rules on the same selector. Editing the single existing block keeps the cascade predictable."
+      "what": "Left the credibility section certification badge images unchanged.",
+      "why": "The spec asks to add loading='lazy' to below-fold images if present; those <img> tags already had loading=\"lazy\" and decoding=\"async\", so no further change was required."
+    },
+    {
+      "what": "Added the new Performance & Optimization section directly before the existing Technical Support section in README.md.",
+      "why": "This keeps the operational/support content grouped at the end while placing the new performance content alongside related quality-focused sections (Browser Compatibility, Accessibility, Local Preview)."
     }
   ],
   "tools_used": [
