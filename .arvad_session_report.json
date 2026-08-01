@@ -1,23 +1,35 @@
 {
-  "files_created": [],
+  "files_created": ["script.js"],
   "files_modified": ["styles.css", "index.html"],
   "decisions": [
     {
-      "what": "Added footer CSS section (section 13) with dark background, 4-column responsive grid, contact link icon styling, social links, and footer-bottom bar.",
-      "why": "Specification requires professional dark footer with multi-column responsive layout, styled contact links, social icon hover animation, and copyright bar."
+      "what": "Wrapped script.js body in an IIFE with 'use strict'.",
+      "why": "Prevents global namespace pollution while satisfying the strict-mode requirement in the specification."
     },
     {
-      "what": "Wrapped the four footer columns in a .footer-columns grid container inside .footer-content, and kept footer-bottom inside .footer-content.",
-      "why": "Specification calls for wrapping columns in a footer-columns container so the CSS grid can apply; keeping footer-bottom inside footer-content preserves consistent max-width padding."
+      "what": "Selected the form via 'form.contact-form' with a generic 'form' fallback and returned early if none was found.",
+      "why": "Handles the edge case called out in the spec ('form not found') without throwing runtime errors."
     },
     {
-      "what": "Added .social-links class wrapper around the LinkedIn link in the Connect column.",
-      "why": "Specification explicitly requires social-links class on the container holding social media links."
+      "what": "Treated a Formspree action containing the placeholder 'YOUR_FORM_ID' as unconfigured and short-circuited to the error branch.",
+      "why": "Spec explicitly requires handling the case where the Formspree endpoint is not configured; the existing index.html still uses the placeholder id."
     },
     {
-      "what": "Renumbered the reduced-motion section from 13 to 14 to keep numbering sequential after inserting the new footer section.",
-      "why": "Preserves the existing convention of numbered section headers in styles.css."
+      "what": "Linked field-level error <span> elements to their inputs with aria-describedby and set aria-invalid on the input.",
+      "why": "Spec requires accessibility support (aria-describedby) for error/input association."
+    },
+    {
+      "what": "Excluded the honeypot input ([name=_gotcha]) from real-time listeners and silently aborted submission when it was filled.",
+      "why": "Preserves the anti-spam honeypot behavior while matching the spec's requirement to check that it stays empty."
+    },
+    {
+      "what": "Appended the new CSS block as a new numbered section (15) at the end of styles.css.",
+      "why": "Follows the existing file's numbered-section convention without disturbing prior rules."
+    },
+    {
+      "what": "Placed the <script src=\"script.js\"> tag as the last element before </body>, after <footer>.",
+      "why": "Ensures all DOM elements are parsed before script execution, per the spec."
     }
   ],
-  "tools_used": ["Read", "Edit", "Write"]
+  "tools_used": ["Read", "Write", "Edit", "Bash"]
 }
