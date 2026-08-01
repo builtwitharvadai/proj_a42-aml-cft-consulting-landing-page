@@ -947,3 +947,59 @@ footer {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* ============================================= */
+/* 15. JavaScript-Generated Feedback States      */
+/* ============================================= */
+/* Styles for elements dynamically added by      */
+/* script.js: field-level error messages,        */
+/* invalid input states, form-level success      */
+/* messages, and disabled submit button state.   */
+/* ============================================= */
+
+/* Inline field-level error message */
+.error-message {
+  color: var(--color-error, #dc2626);
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+  display: block;
+}
+
+/* Invalid input / textarea visual state */
+input.invalid,
+textarea.invalid {
+  border-color: var(--color-error, #dc2626);
+  background: #fef2f2;
+}
+
+/* Form-level success message after submission */
+.success-message {
+  background: #d1fae5;
+  border: 2px solid #10b981;
+  color: #065f46;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Form-level error message after failed submission */
+.form-error-message {
+  background: #fef2f2;
+  border: 2px solid var(--color-error, #dc2626);
+  color: #7f1d1d;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Submit button loading / disabled state */
+button[type='submit']:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+  transform: none;
+}
