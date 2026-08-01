@@ -227,6 +227,47 @@ Then visit [http://localhost:8000](http://localhost:8000).
 
 ---
 
+## Performance & Optimization
+
+### Performance Targets
+
+Target Lighthouse scores: **Performance 90+, Accessibility 90+, Best Practices 90+, SEO 90+**.
+
+### Optimizations Applied
+
+- Image optimization via Unsplash URL parameters
+- Lazy loading for below-fold images
+- Efficient CSS with custom properties
+- Vanilla JavaScript for minimal overhead
+- Font Awesome and Google Fonts loaded from CDN
+
+### SEO
+
+- Comprehensive meta tags for search engines and social sharing
+- Semantic HTML5 structure
+- Descriptive alt text for images
+
+### Cross-Browser Compatibility
+
+- Tested on Chrome, Firefox, Safari, Edge
+- Uses modern CSS features with fallbacks
+- JavaScript uses widely-supported APIs
+
+### Future Enhancements (Optional)
+
+- Consider CSS/JS minification for production
+- Implement Content Security Policy headers
+- Add structured data (JSON-LD) for rich search results
+- Set up web analytics (Google Analytics, Plausible)
+
+### Testing Instructions
+
+- Run Lighthouse audit: Open Chrome DevTools > Lighthouse tab > Generate report
+- Test across devices using browser dev tools responsive mode
+- Verify form submission with Formspree
+
+---
+
 ## Technical Support
 
 For issues that cannot be resolved by editing content:
