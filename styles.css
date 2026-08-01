@@ -410,6 +410,7 @@ nav a:focus {
   font-size: 1.5rem;
   color: var(--color-text-primary);
   padding: 0.5rem;
+  transition: color 0.3s;
 }
 
 .mobile-menu-toggle:hover,
@@ -417,9 +418,46 @@ nav a:focus {
   color: var(--color-primary);
 }
 
+.mobile-menu-toggle.open i {
+  color: var(--color-primary);
+}
+
+/* Body scroll lock while the mobile menu is open. */
+body.menu-open {
+  overflow: hidden;
+}
+
 @media (max-width: 768px) {
   nav ul {
     display: none;
+    position: fixed;
+    top: 70px; /* below sticky header */
+    left: 0;
+    right: 0;
+    background: white;
+    flex-direction: column;
+    padding: 2rem 1rem;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    z-index: 999;
+    opacity: 0;
+    transform: translateY(-20px);
+    transition: opacity 0.3s, transform 0.3s;
+  }
+
+  nav ul.active {
+    display: flex;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  nav ul li {
+    margin: 0;
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #e2e8f0;
+  }
+
+  nav ul li:last-child {
+    border-bottom: none;
   }
 
   .mobile-menu-toggle {

@@ -240,3 +240,64 @@
     }
   });
 })();
+
+/* ============================================================
+ * 6. Mobile Navigation Menu Toggle
+ * ------------------------------------------------------------
+ * Hamburger button controls visibility of the primary nav on
+ * small screens. Includes keyboard activation, ARIA state
+ * updates, and auto-close after an in-menu link is clicked.
+ * ============================================================ */
+(function () {
+  const mobileMenuToggle = document.querySelector('.mobile-menu-toggle');
+  const navMenu = document.querySelector('nav ul');
+  const navLinks = document.querySelectorAll('nav a');
+
+  // Bail out gracefully if the required elements are not present.
+  if (!mobileMenuToggle || !navMenu) {
+    return;
+  }
+
+  function toggleMobileMenu() {
+    // Toggle open/closed state on menu, button, and body scroll lock.
+    navMenu.classList.toggle('active');
+    mobileMenuToggle.classList.toggle('open');
+    document.body.classList.toggle('menu-open');
+
+    // Swap the hamburger icon between bars and close (times).
+    const icon = mobileMenuToggle.querySelector('i');
+    if (icon) {
+      if (navMenu.classList.contains('active')) {
+        icon.classList.remove('fa-bars');
+        icon.classList.add('fa-times');
+      } else {
+        icon.classList.remove('fa-times');
+        icon.classList.add('fa-bars');
+      }
+    }
+
+    // Reflect open state on the toggle button for assistive tech.
+    const isOpen = navMenu.classList.contains('active');
+    mobileMenuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  }
+
+  // Click handler: primary interaction path.
+  mobileMenuToggle.addEventListener('click', toggleMobileMenu);
+
+  // Keyboard handler: Enter / Space activates the toggle for a11y.
+  mobileMenuToggle.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' || e.key === ' ') {
+      e.preventDefault();
+      toggleMobileMenu();
+    }
+  });
+
+  // Close the menu whenever a nav link is clicked (post-navigation cleanup).
+  navLinks.forEach((link) => {
+    link.addEventListener('click', () => {
+      if (navMenu.classList.contains('active')) {
+        toggleMobileMenu();
+      }
+    });
+  });
+})();
